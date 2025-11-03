@@ -1,3 +1,5 @@
+import 'package:chinese_calendar/pages/calendar_computed/calendar_computed_binding.dart';
+import 'package:chinese_calendar/pages/calendar_computed/calendar_computed_view.dart';
 import 'package:chinese_calendar/pages/calendar_first/calendar_first_binding.dart';
 import 'package:chinese_calendar/pages/calendar_first/calendar_first_view.dart';
 import 'package:chinese_calendar/pages/calendar_second/calendar_second_binding.dart';
@@ -8,6 +10,7 @@ import 'package:chinese_calendar/pages/calendar_third/calendar_third_binding.dar
 import 'package:chinese_calendar/pages/calendar_third/calendar_third_view.dart';
 import 'package:chinese_calendar/pages/calendar_third/luck_details/luck_details_binding.dart';
 import 'package:chinese_calendar/pages/calendar_third/luck_details/luck_details_view.dart';
+import 'package:chinese_calendar/pages/calendar_third/luck_details/luck_result.dart';
 import 'package:chinese_calendar/pages/calendar_third/luck_list/luck_list_binding.dart';
 import 'package:chinese_calendar/pages/calendar_third/luck_list/luck_list_view.dart';
 import 'package:flutter/material.dart';
@@ -53,7 +56,7 @@ class MyApp extends StatelessWidget {
     return GetMaterialApp(
       debugShowCheckedModeBanner: false,
       getPages: Movie,
-      initialRoute: '/calendarTab',
+      initialRoute: '/',
       theme: ThemeData(
         useMaterial3: true,
         primaryColor: primaryColor,
@@ -86,10 +89,12 @@ class MyApp extends StatelessWidget {
   }
 }
 List<GetPage<dynamic>> Movie = [
+  GetPage(name: '/', page: () => CalendarComputedView(), binding: CalendarComputedBinding()),
   GetPage(name: '/calendarTab', page: () => CalendarTabPage(), binding: CalendarTabBinding()),
   GetPage(name: '/calendarFirst' , page: () => CalendarFirstPage(), binding: CalendarFirstBinding()),
   GetPage(name: '/calendarSecond' , page: () => CalendarSecondPage(), binding: CalendarSecondBinding()),
   GetPage(name: '/calendarThird' , page: () => CalendarThirdPage(), binding: CalendarThirdBinding()),
   GetPage(name: '/luckList', page: () => LuckListPage(), binding: LuckListBinding()),
   GetPage(name: '/luckDetail', page: () => LuckDetailsPage(), binding: LuckDetailsBinding()),
+  GetPage(name: '/luckResult', page: () => LuckResult()),
 ];

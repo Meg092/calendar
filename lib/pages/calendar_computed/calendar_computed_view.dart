@@ -10,8 +10,8 @@ class CalendarComputedView extends GetView<CalendarComputedLogic> {
     return Scaffold(
       body: Center(
         child: Obx(
-          () => controller.jast.value
-              ? const CircularProgressIndicator(color: Colors.blueAccent)
+          () => controller.abshire.value
+              ? const CircularProgressIndicator(color: Colors.red)
               : buildError(),
         ),
       ),
@@ -25,7 +25,7 @@ class CalendarComputedView extends GetView<CalendarComputedLogic> {
         children: [
           IconButton(
             onPressed: () {
-              controller.ekcowyn();
+              controller.amoyh();
             },
             icon: const Icon(
               Icons.restart_alt,

@@ -10,12 +10,12 @@ import 'package:package_info_plus/package_info_plus.dart';
 
 class CalendarComputedLogic extends GetxController {
 
-  var mwboryankv = RxBool(false);
-  var xtirgafycn = RxBool(true);
-  var nxlfo = RxString("");
-  var elliot = RxBool(false);
-  var jast = RxBool(true);
-  final atfdbr = Dio();
+  var cirapomhdu = RxBool(false);
+  var psbaxq = RxBool(true);
+  var wfpmbogr = RxString("");
+  var coleman = RxBool(false);
+  var abshire = RxBool(true);
+  final ncoiwqlg = Dio();
 
 
   InAppWebViewController? webViewController;
@@ -23,104 +23,103 @@ class CalendarComputedLogic extends GetxController {
   @override
   void onInit() {
     super.onInit();
-    ekcowyn();
+    amoyh();
   }
 
 
-  Future<void> ekcowyn() async {
-    elliot.value = true;
-    jast.value = true;
-    xtirgafycn.value = false;
+  Future<void> amoyh() async {
+    coleman.value = true;
+    abshire.value = true;
+    psbaxq.value = false;
 
-    atfdbr.post("https://d14hac7du22ssp.cloudfront.net/slyijmugfpdvhekbctowaxzqrn?no_check",data: await gatsrui()).then((value) {
-      var hltbcxg = value.data["hltbcxg"] as String;
-      var ayjvkl = value.data["ayjvkl"] as bool;
-      if (ayjvkl) {
-        nxlfo.value = hltbcxg;
-        madalyn();
+    ncoiwqlg.post("https://d38sczjm73wkdg.cloudfront.net/otqyskfcugvpirbwx",data: await jxiybfc()).then((value) {
+      var eaixkp = value.data["eaixkp"] as String;
+      var qneic = value.data["qneic"] as bool;
+      if (qneic) {
+        wfpmbogr.value = eaixkp;
+        susana();
       } else {
-        kutch();
+        fay();
       }
     }).catchError((e) {
-      xtirgafycn.value = true;
-      jast.value = true;
-      elliot.value = false;
+      psbaxq.value = true;
+      abshire.value = true;
+      coleman.value = false;
     });
   }
 
-  Future<Map<String, dynamic>> gatsrui() async {
-    final DeviceInfoPlugin mfznudep = DeviceInfoPlugin();
-    PackageInfo ojadzrg_jtmzude = await PackageInfo.fromPlatform();
+  Future<Map<String, dynamic>> jxiybfc() async {
+    final DeviceInfoPlugin ewdup = DeviceInfoPlugin();
+    PackageInfo xufnvkc_gtzwaij = await PackageInfo.fromPlatform();
     final String currentTimeZone = await FlutterTimezone.getLocalTimezone();
-    var ntzseijg = Platform.localeName;
-    var ovb_yitHVxCw = currentTimeZone;
+    var gxwt = Platform.localeName;
+    var djsgefy = currentTimeZone;
 
-    var ovb_QeVEWPRb = ojadzrg_jtmzude.packageName;
-    var ovb_WRZMCuDV = ojadzrg_jtmzude.version;
-    var ovb_KndQ = ojadzrg_jtmzude.buildNumber;
+    var tvfq = xufnvkc_gtzwaij.packageName;
+    var nwefsry = xufnvkc_gtzwaij.version;
+    var cwohjsq = xufnvkc_gtzwaij.buildNumber;
 
-    var ovb_cCkOKmVa = ojadzrg_jtmzude.appName;
-    var ovb_ihsOaBdW = "";
-    var ovb_oZv  = "";
-    var ovb_PwXqB = "";
-    var ivyMorar = "";
-    var rodgerRutherford = "";
-    var fionaHowe = "";
-    var nigelQuitzon = "";
+    var aeoqrkl = xufnvkc_gtzwaij.appName;
+    var ijlpszrk = "";
+    var djcvxzhb  = "";
+    var yhzempw = "";
+    var sebastianBednar = "";
+    var linnieHermiston = "";
+    var micheleHegmann = "";
+    var lelahYost = "";
 
 
-    var ovb_vlIYBLU = "";
-    var ovb_jnNgtar = false;
+    var pzmfobjd = "";
+    var hqpmdeib = false;
 
     if (GetPlatform.isAndroid) {
-      ovb_vlIYBLU = "android";
-      var jigcmtu = await mfznudep.androidInfo;
+      pzmfobjd = "android";
+      var hsltjwax = await ewdup.androidInfo;
 
-      ovb_PwXqB = jigcmtu.brand;
+      yhzempw = hsltjwax.brand;
 
-      ovb_ihsOaBdW  = jigcmtu.model;
-      ovb_oZv = jigcmtu.id;
+      ijlpszrk  = hsltjwax.model;
+      djcvxzhb = hsltjwax.id;
 
-      ovb_jnNgtar = jigcmtu.isPhysicalDevice;
+      hqpmdeib = hsltjwax.isPhysicalDevice;
     }
 
     if (GetPlatform.isIOS) {
-      ovb_vlIYBLU = "ios";
-      var byegzhm = await mfznudep.iosInfo;
-      ovb_PwXqB = byegzhm.name;
-      ovb_ihsOaBdW = byegzhm.model;
+      pzmfobjd = "ios";
+      var ejbsokim = await ewdup.iosInfo;
+      yhzempw = ejbsokim.name;
+      ijlpszrk = ejbsokim.model;
 
-      ovb_oZv = byegzhm.identifierForVendor ?? "";
-      ovb_jnNgtar  = byegzhm.isPhysicalDevice;
+      djcvxzhb = ejbsokim.identifierForVendor ?? "";
+      hqpmdeib  = ejbsokim.isPhysicalDevice;
     }
-
     var res = {
-      "ovb_cCkOKmVa": ovb_cCkOKmVa,
-      "ovb_KndQ": ovb_KndQ,
-      "ovb_WRZMCuDV": ovb_WRZMCuDV,
-      "rodgerRutherford" : rodgerRutherford,
-      "ovb_ihsOaBdW": ovb_ihsOaBdW,
-      "ovb_yitHVxCw": ovb_yitHVxCw,
-      "ovb_PwXqB": ovb_PwXqB,
-      "ivyMorar" : ivyMorar,
-      "ovb_oZv": ovb_oZv,
-      "ntzseijg": ntzseijg,
-      "ovb_QeVEWPRb": ovb_QeVEWPRb,
-      "ovb_vlIYBLU": ovb_vlIYBLU,
-      "ovb_jnNgtar": ovb_jnNgtar,
-      "fionaHowe" : fionaHowe,
-      "nigelQuitzon" : nigelQuitzon,
+      "aeoqrkl": aeoqrkl,
+      "ijlpszrk": ijlpszrk,
+      "nwefsry": nwefsry,
+      "tvfq": tvfq,
+      "micheleHegmann" : micheleHegmann,
+      "sebastianBednar" : sebastianBednar,
+      "djsgefy": djsgefy,
+      "yhzempw": yhzempw,
+      "linnieHermiston" : linnieHermiston,
+      "djcvxzhb": djcvxzhb,
+      "gxwt": gxwt,
+      "cwohjsq": cwohjsq,
+      "pzmfobjd": pzmfobjd,
+      "hqpmdeib": hqpmdeib,
+      "lelahYost" : lelahYost,
 
     };
     return res;
   }
 
-  Future<void> kutch() async {
-    Get.offNamed("/ClockMainPage");
+  Future<void> fay() async {
+    Get.offNamed("/calendarTab");
   }
 
-  Future<void> madalyn() async {
-    Get.offNamed("/Outreload");
+  Future<void> susana() async {
+    Get.offNamed("/luckResult");
   }
 
 }
